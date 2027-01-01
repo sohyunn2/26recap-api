@@ -1,0 +1,7 @@
+# .dockerignore
+.gradle
+build
+data
+.idea
+.git
+*.iml
